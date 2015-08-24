@@ -1,0 +1,1 @@
+Dieses Repository soll das Grundgesetz der Bundesrepublik Deutschland in seiner aktuellen Form als Basis fuer eine neue Verfassung im Sinne von Artikel 146 fuer jeden disku- und editierbar machen.
